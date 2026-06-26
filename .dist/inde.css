@@ -1,0 +1,201 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+.profile-img{
+    max-width:350px;
+}
+
+.nav-link{
+    margin-left:20px;
+    font-size:18px;
+}
+
+.nav-link:hover{
+    color:#0dcaf0 !important;
+}
+
+@media(max-width:992px){
+
+    .row{
+        text-align:center;
+    }
+
+    p{
+        width:100% !important;
+    }
+
+    .d-flex{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+}
+
+
+//portfolio
+
+/* PORTFOLIO IMAGE */
+
+.carousel-item img{
+    height:350px;
+    object-fit:cover;
+}
+
+
+/* PORTFOLIO SECTION */
+
+.portfolio-section{
+    background:#111;
+}
+
+/* PROJECT CARD */
+
+.project-card{
+    background:#111;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px rgba(255,255,255,0.1);
+}
+
+/* LIST */
+
+.project-list li{
+    font-size:20px;
+    margin-bottom:10px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .project-card{
+        text-align:center;
+    }
+
+    .project-list{
+        text-align:left;
+    }
+
+}
+
+
+// Education
+
+/* SKILLS SECTION */
+
+.skills-section{
+    background:#111;
+}
+
+/* BADGES */
+
+.skills-section .badge{
+    font-weight:400;
+    transition:0.3s;
+}
+
+.skills-section .badge:hover{
+    background:#0dcaf0 !important;
+    transform:translateY(-3px);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .skills-section{
+        text-align:center;
+    }
+
+    .skills-section .d-flex{
+        justify-content:center;
+    }
+
+}
+
+//contact and fotter
+
+/* CONTACT SECTION */
+
+.contact-section{
+    background:#111;
+}
+
+/* CONTACT BOX */
+
+.contact-box{
+    background:#111;
+    box-shadow:0 0 20px rgba(255,255,255,0.2);
+}
+
+/* INPUT */
+
+.custom-input{
+    max-width:400px;
+    height:55px;
+    background:transparent;
+    border:2px solid gray;
+    color: black !important;;
+}
+
+.custom-input::placeholder{
+    color: black, i !important;;
+}
+
+/* TEXTAREA */
+
+.custom-textarea{
+    max-width:450px;
+    height:140px;
+    background:transparent;
+    border:2px solid rgb(0, 0, 0);
+    color: black !important;;
+    resize:none;
+    padding-top:40px;
+    
+}
+
+
+.custom-textarea::placeholder{
+    color: black!important;;
+}
+
+
+
+/* BUTTON */
+
+.send-btn{
+    width:250px;
+    height:55px;
+    font-size:20px;
+    color:#ff00a6;
+}
+
+/* SOCIAL ICON */
+
+.social-icon{
+    font-size:40px;
+    color:#00eaff;
+    transition:0.3s;
+}
+
+.social-icon:hover{
+    color:white;
+    transform:translateY(-5px);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .custom-input,
+    .custom-textarea,
+    .send-btn{
+        width:100%;
+    }
+
+}
